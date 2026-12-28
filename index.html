@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#151a1b"><title>DUSTLINE · 荒境竞速</title>
+<link rel="stylesheet" href="style.css"></head>
+<body data-mode="menu">
+<canvas id="world" aria-label="荒境竞速，第一人称越野赛"></canvas>
+<div id="shade"></div>
+<header><div id="brand"><svg viewBox="0 0 50 28"><path d="M1 26 16 2h7L8 26zm11 0L27 2h7L19 26zm11 0L38 2h10L33 26z"/></svg> DUSTLINE <i></i><small>RALLY SERIES</small></div>
+<div id="tools"><button id="sound" aria-label="切换声音"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z" fill="currentColor"/><path id="waves" d="M15 8q4 4 0 8m3-11q7 7 0 14"/><path id="mute" d="M16 9l6 6m0-6-6 6"/></svg></button><button id="full" aria-label="切换全屏"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button><button id="pause" aria-label="暂停"><svg viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></svg></button></div></header>
+<main id="menu"><div class="eyebrow"><b></b> 荒 境 竞 速 <span> / </span> 越野挑战赛</div>
+<h1>DUST<span>LINE</span></h1>
+<div class="route"><svg viewBox="0 0 24 24"><path d="M12 22S4 13 4 9a8 8 0 1 1 16 0c0 4-8 13-8 13Z"/><circle cx="12" cy="9" r="2.7"/></svg> 落日峡谷 <i></i> 3.60 KM <i></i> 6 车竞速</div>
+<button class="primary" id="start">开始比赛 <svg viewBox="0 0 36 24"><path d="m4 2 10 10L4 22m13-20 10 10-10 10"/></svg></button>
+<div class="best">个人最佳 <strong id="record">--:--.---</strong></div></main>
+<footer><span><kbd>W</kbd><kbd>S</kbd> 油门 / 刹车</span><span><kbd>A</kbd><kbd>D</kbd> 转向</span><span><kbd>空格</kbd> 氮气</span><span><kbd>ESC</kbd> 暂停</span></footer>
+<section id="hud"><div class="rank"><strong id="place">6</strong> / 6 <small>排名</small></div><div id="timer">00:00.000</div><div id="progress"><span id="distance">0 M</span><div><b></b></div><span>3.60 KM</span></div>
+<div id="nitro">N₂O <div><b></b></div></div><div id="hint"></div><div id="count"></div>
+<div id="touch"><div><button data-key="left" aria-label="左转">❮</button><button data-key="right" aria-label="右转">❯</button></div><div><button data-key="boost">N₂O</button><button data-key="brake">刹车</button><button data-key="gas">油门</button></div></div></section>
+<section id="dialog"><div><div class="eyebrow" id="result">DUSTLINE / 落日峡谷</div><h2 id="title">比赛暂停</h2><p id="detail"></p><button class="primary" id="resume">继续比赛</button><button class="secondary" id="retry">重新开始</button><button class="secondary" id="home">返回主界面</button></div></section>
+<script src="sky.js"></script><script src="sprites.js"></script><script src="cockpit.js"></script><script src="game.js"></script></body></html>
